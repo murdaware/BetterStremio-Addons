@@ -2,6 +2,8 @@
  * @name Auto Pick Source
  * @description One-click movie and episode playback with manual source selection.
  * @version 2.3.1
+ * @updateURL https://raw.githubusercontent.com/murdaware/BetterStremio-Addons/main/plugins/auto-pick-source.plugin.js
+ * @autoUpdate true
  */
 ({settings:[],start(api){
 const streamSel='[class*="stream-container"],[class*="stream-item"],[data-testid="stream"],[data-testid="stream-item"],a[href*="#/player/"]';

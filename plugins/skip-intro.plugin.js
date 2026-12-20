@@ -2,6 +2,8 @@
  * @name Skip Intro
  * @description Automatically look up episode intros and recaps from IntroDB, TheIntroDB and IntroHater; native timestamps also supported.
  * @version 2.2.1
+ * @updateURL https://raw.githubusercontent.com/murdaware/BetterStremio-Addons/main/plugins/skip-intro.plugin.js
+ * @autoUpdate true
  * Requires BetterStremio 0.4.4+ (Plugin Toolkit 1.1).
  *
  * Providers: https://api.introdb.app/ (segments API)
