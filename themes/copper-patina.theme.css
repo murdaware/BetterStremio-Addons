@@ -1,0 +1,49 @@
+/*
+ * @name Copper Patina
+ * @description Weathered teal metal with copper accents.
+ */
+/* Apply palette at each inheritance boundary, including native theme wrappers. */
+html:root:root:root, html:root:root:root body, html:root:root:root body * {
+  --primary-background-color: #10201f !important;
+  --secondary-background-color: #253a37 !important;
+  --surface-background-color: #253a37 !important;
+  --modal-background-color: #253a37 !important;
+  --primary-foreground-color: #f8eee5 !important;
+  --secondary-foreground-color: #b6c7bd !important;
+  --accent-color: #e3a577 !important;
+}
+html:root:root:root, html:root:root:root body {
+  background-color: #10201f !important;
+  color: #f8eee5;
+}
+
+/* Native Stremio palette aliases and application shells. */
+html:root:root:root, html:root:root:root body, html:root:root:root body * {
+  --background-color-primary: #10201f !important;
+  --background-color-secondary: #253a37 !important;
+  --foreground-color-primary: #f8eee5 !important;
+  --foreground-color-secondary: #b6c7bd !important;
+  --primary-color: #e3a577 !important;
+  --secondary-color: #e3a577 !important;
+  --accent-color-primary: #e3a577 !important;
+  --background-color: #10201f !important;
+  --background-gradient: linear-gradient(#10201f, #10201f) !important;
+}
+html:root:root:root, html:root:root:root body,
+html:root:root:root body > #root,
+html:root:root:root body > #app,
+html:root:root:root :is([class^="app-container-"], [class*=" app-container-"], [class^="settings-container-"], [class^="settings-content-"], [class^="background-container-"], [class^="main-container-"]) {
+  background-color: #10201f !important;
+  background-image: none !important;
+}
+html:root:root:root :is(#betterstremio-page .bs-toggle[aria-checked="true"], #betterstremio-page .bs-check[aria-checked="true"]) { background: #e3a577 !important; border-color: #e3a577 !important; }
+html:root:root:root #betterstremio-page .bs-tabs a[aria-current="page"] { background: #253a37 !important; border-color: #e3a577 !important; }
+html:root:root:root #betterstremio-nav a[aria-current="page"] { box-shadow: inset 3px 0 #e3a577 !important; }
+html:root:root:root :is(nav a[aria-current="page"], [class^="nav-tab-"][aria-selected="true"]) { color: #e3a577 !important; }
+
+/* Self-contained texture on the outer shell, not on video or poster images. */
+html:root:root:root body, html:root:root:root body > #root, html:root:root:root body > #app, html:root:root:root :is([class^="app-container-"], [class*=" app-container-"], [class^="background-container-"]) {
+  background-image: url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%22180%22%20height%3D%22180%22%3E%3Cfilter%20id%3D%22n%22%3E%3CfeTurbulence%20type%3D%22fractalNoise%22%20baseFrequency%3D%22.78%22%20numOctaves%3D%223%22%20stitchTiles%3D%22stitch%22%2F%3E%3C%2Ffilter%3E%3Crect%20width%3D%22100%25%22%20height%3D%22100%25%22%20filter%3D%22url%28%23n%29%22%20opacity%3D%22.13%22%2F%3E%3C%2Fsvg%3E"), radial-gradient(ellipse at 10% 20%, #b66c4030, transparent 45%), radial-gradient(ellipse at 85% 80%, #3e9c8530, transparent 55%) !important;
+  background-size: 180px 180px, auto, auto !important;
+  background-repeat: repeat !important;
+}

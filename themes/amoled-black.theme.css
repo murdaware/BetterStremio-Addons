@@ -1,0 +1,42 @@
+/*
+ * @name AMOLED Black
+ * @description Pure black with silver accents.
+ */
+/* Apply palette at each inheritance boundary, including native theme wrappers. */
+html:root:root:root, html:root:root:root body, html:root:root:root body * {
+  --primary-background-color: #000000 !important;
+  --secondary-background-color: #151515 !important;
+  --surface-background-color: #151515 !important;
+  --modal-background-color: #151515 !important;
+  --primary-foreground-color: #ffffff !important;
+  --secondary-foreground-color: #a1a1aa !important;
+  --accent-color: #dddddd !important;
+}
+html:root:root:root, html:root:root:root body {
+  background-color: #000000 !important;
+  color: #ffffff;
+}
+
+/* Native Stremio palette aliases and application shells. */
+html:root:root:root, html:root:root:root body, html:root:root:root body * {
+  --background-color-primary: #000000 !important;
+  --background-color-secondary: #151515 !important;
+  --foreground-color-primary: #ffffff !important;
+  --foreground-color-secondary: #a1a1aa !important;
+  --primary-color: #dddddd !important;
+  --secondary-color: #dddddd !important;
+  --accent-color-primary: #dddddd !important;
+  --background-color: #000000 !important;
+  --background-gradient: linear-gradient(#000000, #000000) !important;
+}
+html:root:root:root, html:root:root:root body,
+html:root:root:root body > #root,
+html:root:root:root body > #app,
+html:root:root:root :is([class^="app-container-"], [class*=" app-container-"], [class^="settings-container-"], [class^="settings-content-"], [class^="background-container-"], [class^="main-container-"]) {
+  background-color: #000000 !important;
+  background-image: none !important;
+}
+html:root:root:root :is(#betterstremio-page .bs-toggle[aria-checked="true"], #betterstremio-page .bs-check[aria-checked="true"]) { background: #dddddd !important; border-color: #dddddd !important; }
+html:root:root:root #betterstremio-page .bs-tabs a[aria-current="page"] { background: #151515 !important; border-color: #dddddd !important; }
+html:root:root:root #betterstremio-nav a[aria-current="page"] { box-shadow: inset 3px 0 #dddddd !important; }
+html:root:root:root :is(nav a[aria-current="page"], [class^="nav-tab-"][aria-selected="true"]) { color: #dddddd !important; }

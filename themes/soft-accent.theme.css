@@ -1,0 +1,9 @@
+/*
+ * @name Soft Accent
+ * @description Add a subtle lavender keyboard-focus highlight.
+ */
+/* Optional example: adds a subtle focus highlight without replacing Stremio's layout. */
+:focus-visible {
+  outline: 2px solid #b6a3ff !important;
+  outline-offset: 3px;
+}

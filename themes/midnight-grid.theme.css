@@ -1,0 +1,49 @@
+/*
+ * @name Midnight Grid
+ * @description Blueprint grid with cyan highlights.
+ */
+/* Apply palette at each inheritance boundary, including native theme wrappers. */
+html:root:root:root, html:root:root:root body, html:root:root:root body * {
+  --primary-background-color: #091522 !important;
+  --secondary-background-color: #142b3d !important;
+  --surface-background-color: #142b3d !important;
+  --modal-background-color: #142b3d !important;
+  --primary-foreground-color: #e4f8ff !important;
+  --secondary-foreground-color: #9bbdce !important;
+  --accent-color: #45d8ef !important;
+}
+html:root:root:root, html:root:root:root body {
+  background-color: #091522 !important;
+  color: #e4f8ff;
+}
+
+/* Native Stremio palette aliases and application shells. */
+html:root:root:root, html:root:root:root body, html:root:root:root body * {
+  --background-color-primary: #091522 !important;
+  --background-color-secondary: #142b3d !important;
+  --foreground-color-primary: #e4f8ff !important;
+  --foreground-color-secondary: #9bbdce !important;
+  --primary-color: #45d8ef !important;
+  --secondary-color: #45d8ef !important;
+  --accent-color-primary: #45d8ef !important;
+  --background-color: #091522 !important;
+  --background-gradient: linear-gradient(#091522, #091522) !important;
+}
+html:root:root:root, html:root:root:root body,
+html:root:root:root body > #root,
+html:root:root:root body > #app,
+html:root:root:root :is([class^="app-container-"], [class*=" app-container-"], [class^="settings-container-"], [class^="settings-content-"], [class^="background-container-"], [class^="main-container-"]) {
+  background-color: #091522 !important;
+  background-image: none !important;
+}
+html:root:root:root :is(#betterstremio-page .bs-toggle[aria-checked="true"], #betterstremio-page .bs-check[aria-checked="true"]) { background: #45d8ef !important; border-color: #45d8ef !important; }
+html:root:root:root #betterstremio-page .bs-tabs a[aria-current="page"] { background: #142b3d !important; border-color: #45d8ef !important; }
+html:root:root:root #betterstremio-nav a[aria-current="page"] { box-shadow: inset 3px 0 #45d8ef !important; }
+html:root:root:root :is(nav a[aria-current="page"], [class^="nav-tab-"][aria-selected="true"]) { color: #45d8ef !important; }
+
+/* Self-contained texture on the outer shell, not on video or poster images. */
+html:root:root:root body, html:root:root:root body > #root, html:root:root:root body > #app, html:root:root:root :is([class^="app-container-"], [class*=" app-container-"], [class^="background-container-"]) {
+  background-image: url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%22180%22%20height%3D%22180%22%3E%3Cfilter%20id%3D%22n%22%3E%3CfeTurbulence%20type%3D%22fractalNoise%22%20baseFrequency%3D%22.78%22%20numOctaves%3D%223%22%20stitchTiles%3D%22stitch%22%2F%3E%3C%2Ffilter%3E%3Crect%20width%3D%22100%25%22%20height%3D%22100%25%22%20filter%3D%22url%28%23n%29%22%20opacity%3D%22.13%22%2F%3E%3C%2Fsvg%3E"), linear-gradient(#45d8ef0c 1px, transparent 1px), linear-gradient(90deg, #45d8ef0c 1px, transparent 1px) !important;
+  background-size: 180px 180px, 28px 28px, 28px 28px !important;
+  background-repeat: repeat !important;
+}

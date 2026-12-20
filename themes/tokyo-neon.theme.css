@@ -1,0 +1,42 @@
+/*
+ * @name Tokyo Neon
+ * @description Deep navy with electric purple.
+ */
+/* Apply palette at each inheritance boundary, including native theme wrappers. */
+html:root:root:root, html:root:root:root body, html:root:root:root body * {
+  --primary-background-color: #10101f !important;
+  --secondary-background-color: #24203b !important;
+  --surface-background-color: #24203b !important;
+  --modal-background-color: #24203b !important;
+  --primary-foreground-color: #e0def4 !important;
+  --secondary-foreground-color: #aaa4c8 !important;
+  --accent-color: #bb9af7 !important;
+}
+html:root:root:root, html:root:root:root body {
+  background-color: #10101f !important;
+  color: #e0def4;
+}
+
+/* Native Stremio palette aliases and application shells. */
+html:root:root:root, html:root:root:root body, html:root:root:root body * {
+  --background-color-primary: #10101f !important;
+  --background-color-secondary: #24203b !important;
+  --foreground-color-primary: #e0def4 !important;
+  --foreground-color-secondary: #aaa4c8 !important;
+  --primary-color: #bb9af7 !important;
+  --secondary-color: #bb9af7 !important;
+  --accent-color-primary: #bb9af7 !important;
+  --background-color: #10101f !important;
+  --background-gradient: linear-gradient(#10101f, #10101f) !important;
+}
+html:root:root:root, html:root:root:root body,
+html:root:root:root body > #root,
+html:root:root:root body > #app,
+html:root:root:root :is([class^="app-container-"], [class*=" app-container-"], [class^="settings-container-"], [class^="settings-content-"], [class^="background-container-"], [class^="main-container-"]) {
+  background-color: #10101f !important;
+  background-image: none !important;
+}
+html:root:root:root :is(#betterstremio-page .bs-toggle[aria-checked="true"], #betterstremio-page .bs-check[aria-checked="true"]) { background: #bb9af7 !important; border-color: #bb9af7 !important; }
+html:root:root:root #betterstremio-page .bs-tabs a[aria-current="page"] { background: #24203b !important; border-color: #bb9af7 !important; }
+html:root:root:root #betterstremio-nav a[aria-current="page"] { box-shadow: inset 3px 0 #bb9af7 !important; }
+html:root:root:root :is(nav a[aria-current="page"], [class^="nav-tab-"][aria-selected="true"]) { color: #bb9af7 !important; }

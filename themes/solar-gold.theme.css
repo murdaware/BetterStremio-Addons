@@ -1,0 +1,42 @@
+/*
+ * @name Solar Gold
+ * @description Warm charcoal and amber highlights.
+ */
+/* Apply palette at each inheritance boundary, including native theme wrappers. */
+html:root:root:root, html:root:root:root body, html:root:root:root body * {
+  --primary-background-color: #17130e !important;
+  --secondary-background-color: #30261a !important;
+  --surface-background-color: #30261a !important;
+  --modal-background-color: #30261a !important;
+  --primary-foreground-color: #fff4d8 !important;
+  --secondary-foreground-color: #c9bba0 !important;
+  --accent-color: #fbbf24 !important;
+}
+html:root:root:root, html:root:root:root body {
+  background-color: #17130e !important;
+  color: #fff4d8;
+}
+
+/* Native Stremio palette aliases and application shells. */
+html:root:root:root, html:root:root:root body, html:root:root:root body * {
+  --background-color-primary: #17130e !important;
+  --background-color-secondary: #30261a !important;
+  --foreground-color-primary: #fff4d8 !important;
+  --foreground-color-secondary: #c9bba0 !important;
+  --primary-color: #fbbf24 !important;
+  --secondary-color: #fbbf24 !important;
+  --accent-color-primary: #fbbf24 !important;
+  --background-color: #17130e !important;
+  --background-gradient: linear-gradient(#17130e, #17130e) !important;
+}
+html:root:root:root, html:root:root:root body,
+html:root:root:root body > #root,
+html:root:root:root body > #app,
+html:root:root:root :is([class^="app-container-"], [class*=" app-container-"], [class^="settings-container-"], [class^="settings-content-"], [class^="background-container-"], [class^="main-container-"]) {
+  background-color: #17130e !important;
+  background-image: none !important;
+}
+html:root:root:root :is(#betterstremio-page .bs-toggle[aria-checked="true"], #betterstremio-page .bs-check[aria-checked="true"]) { background: #fbbf24 !important; border-color: #fbbf24 !important; }
+html:root:root:root #betterstremio-page .bs-tabs a[aria-current="page"] { background: #30261a !important; border-color: #fbbf24 !important; }
+html:root:root:root #betterstremio-nav a[aria-current="page"] { box-shadow: inset 3px 0 #fbbf24 !important; }
+html:root:root:root :is(nav a[aria-current="page"], [class^="nav-tab-"][aria-selected="true"]) { color: #fbbf24 !important; }

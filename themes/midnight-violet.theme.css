@@ -1,0 +1,8 @@
+/*
+ * @name Midnight Violet
+ * @description Add a darker violet surface tint and lavender interface accent.
+ */
+html {
+  --surface-background-color: rgba(111, 79, 164, .15) !important;
+  --accent-color: #9c83f5 !important;
+}

@@ -1,0 +1,42 @@
+/*
+ * @name Emerald Night
+ * @description Dark forest green with emerald accents.
+ */
+/* Apply palette at each inheritance boundary, including native theme wrappers. */
+html:root:root:root, html:root:root:root body, html:root:root:root body * {
+  --primary-background-color: #081510 !important;
+  --secondary-background-color: #142b21 !important;
+  --surface-background-color: #142b21 !important;
+  --modal-background-color: #142b21 !important;
+  --primary-foreground-color: #e6fff4 !important;
+  --secondary-foreground-color: #a1c9b7 !important;
+  --accent-color: #34d399 !important;
+}
+html:root:root:root, html:root:root:root body {
+  background-color: #081510 !important;
+  color: #e6fff4;
+}
+
+/* Native Stremio palette aliases and application shells. */
+html:root:root:root, html:root:root:root body, html:root:root:root body * {
+  --background-color-primary: #081510 !important;
+  --background-color-secondary: #142b21 !important;
+  --foreground-color-primary: #e6fff4 !important;
+  --foreground-color-secondary: #a1c9b7 !important;
+  --primary-color: #34d399 !important;
+  --secondary-color: #34d399 !important;
+  --accent-color-primary: #34d399 !important;
+  --background-color: #081510 !important;
+  --background-gradient: linear-gradient(#081510, #081510) !important;
+}
+html:root:root:root, html:root:root:root body,
+html:root:root:root body > #root,
+html:root:root:root body > #app,
+html:root:root:root :is([class^="app-container-"], [class*=" app-container-"], [class^="settings-container-"], [class^="settings-content-"], [class^="background-container-"], [class^="main-container-"]) {
+  background-color: #081510 !important;
+  background-image: none !important;
+}
+html:root:root:root :is(#betterstremio-page .bs-toggle[aria-checked="true"], #betterstremio-page .bs-check[aria-checked="true"]) { background: #34d399 !important; border-color: #34d399 !important; }
+html:root:root:root #betterstremio-page .bs-tabs a[aria-current="page"] { background: #142b21 !important; border-color: #34d399 !important; }
+html:root:root:root #betterstremio-nav a[aria-current="page"] { box-shadow: inset 3px 0 #34d399 !important; }
+html:root:root:root :is(nav a[aria-current="page"], [class^="nav-tab-"][aria-selected="true"]) { color: #34d399 !important; }
